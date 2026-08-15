@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/SPA_Single-Page-Application/static/css/main.8226d36c.css",
-    "main.js": "/SPA_Single-Page-Application/static/js/main.2d325f0f.js",
+    "main.css": "/SPA_Single-Page-Application/static/css/main.e0976673.css",
+    "main.js": "/SPA_Single-Page-Application/static/js/main.316281ef.js",
     "index.html": "/SPA_Single-Page-Application/index.html",
-    "main.8226d36c.css.map": "/SPA_Single-Page-Application/static/css/main.8226d36c.css.map",
-    "main.2d325f0f.js.map": "/SPA_Single-Page-Application/static/js/main.2d325f0f.js.map"
+    "main.e0976673.css.map": "/SPA_Single-Page-Application/static/css/main.e0976673.css.map",
+    "main.316281ef.js.map": "/SPA_Single-Page-Application/static/js/main.316281ef.js.map"
   },
   "entrypoints": [
-    "static/css/main.8226d36c.css",
-    "static/js/main.2d325f0f.js"
+    "static/css/main.e0976673.css",
+    "static/js/main.316281ef.js"
   ]
 }
