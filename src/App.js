@@ -1,25 +1,26 @@
 import { BrowserRouter as Router, Routes, Route, NavLink, useLocation } from "react-router-dom";
 import { AnimatePresence } from "framer-motion";
-import { useRef, useEffect } from "react";
+import { useState, useEffect } from "react";
 import Home from "./Home";
 import About from "./About";
 import Contact from "./Contact";
 import "./App.css";
 import Notification from "./Notification";
 
-const isFirstRender = { current: true };
-
 function AnimatedRoutes() {
   const location = useLocation();
+  const [isFirstRender, setIsFirstRender] = useState(true);
 
   useEffect(() => {
-    isFirstRender.current = false;
-  }, []);
+    if (isFirstRender && location.pathname === "/") {
+      setIsFirstRender(false);
+    }
+  }, [location, isFirstRender]);
 
   return (
     <AnimatePresence mode="wait">
       <Routes location={location} key={location.pathname}>
-        <Route path="/" element={<Home isInitialLoad={isFirstRender.current} />} />
+        <Route path="/" element={<Home isInitialLoad={isFirstRender} />} />
         <Route path="/about" element={<About />} />
         <Route path="/contact" element={<Contact />} />
       </Routes>

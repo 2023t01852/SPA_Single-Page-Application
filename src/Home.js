@@ -8,10 +8,10 @@ function Home({ isInitialLoad = false }) {
   return (
     <motion.div
       className="page page-home"
-      initial={isInitialLoad ? false : { opacity: 0, y: 12 }}
+      initial={isInitialLoad ? { opacity: 1, y: 0 } : { opacity: 0, y: 12 }}
       animate={{ opacity: 1, y: 0 }}
       exit={{ opacity: 0, y: -12 }}
-      transition={{ duration: 0.35 }}
+      transition={isInitialLoad ? { duration: 0 } : { duration: 0.35 }}
     >
       {/* Hero Section with Decorative Banner */}
       <div className="hero-banner">
